@@ -291,3 +291,23 @@ body { font-family: 'DM Sans', sans-serif; color: #171b2e; background: #f7f8f5; 
     50% { transform: translate(-50%, -50%) rotate(var(--orbit-angle)) scale(1.07) scaleY(.36); }
   }
 }
+
+/* A partnership of independent, complementary businesses. */
+.partnership-section { background: #e7ebe8; }
+.partnership-inner { padding-top: 120px; padding-bottom: 120px; }
+.partnership-heading { margin-bottom: 56px; }
+.partnership-heading > p { max-width: 410px; }
+.partnership-roles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
+.partnership-role { padding-top: 26px; border-top: 1px solid #9eaca5; }
+.partnership-role h3 { font: 700 clamp(25px, 2.6vw, 36px) 'Manrope', sans-serif; letter-spacing: -.045em; }
+.partnership-role p { margin: 16px 0 22px; max-width: 500px; font-size: 1rem; line-height: 1.7; color: #495752; }
+.partnership-role a { display: inline-block; padding-bottom: 5px; border-bottom: 1px solid #1d6259; color: #184d45; font-size: 1rem; font-weight: 700; }
+.partnership-role a:hover { color: #102d29; border-color: #102d29; }
+.partnership-note { margin-top: 52px; padding: 22px 26px; background: #d7e4dc; color: #24433a; font-size: 1rem; line-height: 1.6; font-weight: 600; }
+@media (max-width: 800px) { .partnership-inner { padding-top: 85px; padding-bottom: 90px; } .partnership-roles { grid-template-columns: 1fr; gap: 36px; } .partnership-note { margin-top: 36px; } }
+@media (min-width: 801px) and (max-width: 1100px) {
+  .desktop-nav { gap: 18px; margin-right: 0; }
+  .nav-inner { gap: 16px; }
+  .footer-top { flex-wrap: wrap; }
+  .footer-links { width: 100%; margin-left: 0; flex-wrap: wrap; }
+}

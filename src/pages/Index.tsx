@@ -72,6 +72,20 @@ const Index = () => (
         <div className="service-list">{services.map(({icon: Icon, name, description}) => <div className="service-row" key={name}><Icon size={26} strokeWidth={1.4}/><h3>{name}</h3><p>{description}</p></div>)}</div>
       </div></section>
 
+      <section className="partnership-section" id="partnership" aria-labelledby="partnership-title">
+        <div className="section-wrap partnership-inner">
+          <div className="section-heading partnership-heading">
+            <div><p className="section-label">Our partnership</p><h2 id="partnership-title">Independent businesses.<br />Shared expertise<span>.</span></h2></div>
+            <p>Alongside Consulting DH, we bring together business expertise and digital capabilities to support independent businesses as they grow.</p>
+          </div>
+          <div className="partnership-roles">
+            <div className="partnership-role"><h3>Consulting DH</h3><p>Business development, tendering, director-level management and coordination of specialist support.</p><a href="https://consulting-dh.sales570695.chatgpt.site/" target="_blank" rel="noopener noreferrer">Visit Consulting DH <span className="sr-only">(opens in a new tab)</span></a></div>
+            <div className="partnership-role"><h3>X-Labs</h3><p>Digital services independently scoped and delivered by Xtraordinary Labs Ltd, including websites, applications, automation and design.</p><a href="#services">Explore our services</a></div>
+          </div>
+          <p className="partnership-note">Complementary expertise, clear responsibilities, and support shaped around your business.</p>
+        </div>
+      </section>
+
       <section className="contact-section" id="contact"><div className="contact-copy"><p className="section-label">Get in touch</p><h2>Have an idea<span>?</span><br />Let's talk<span>.</span></h2><p>Tell us what you’re working on. Start a conversation with the Xlab team on WhatsApp.</p><a className="pill-button" href="https://wa.me/2348186202101" target="_blank" rel="noopener noreferrer"><MessageCircle size={18}/> Chat on WhatsApp <ArrowUpRight size={18}/></a></div><div className="contact-art" aria-hidden="true">✳</div></section>
     </main>
     <Footer />
